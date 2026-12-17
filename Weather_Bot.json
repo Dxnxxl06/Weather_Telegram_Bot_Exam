@@ -470,7 +470,7 @@
     },
     {
       "parameters": {
-        "url": "=https://api.telegram.org/bot8702932926:AAEb_HGIqEWDhbOMBrFGzS-Ou1vVlzz1sZ8/getUpdates",
+        "url": "=https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/getUpdates",
         "sendQuery": true,
         "queryParameters": {
           "parameters": [

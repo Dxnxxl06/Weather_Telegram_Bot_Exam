@@ -65,3 +65,6 @@ Respuesta: La IA redacta un resumen creativo de máximo 3 líneas.
 Cierre: Se envía el mensaje al usuario y se guardan los logs en SQL y Sheets.
 
 Desarrollado con ❤️ usando n8n y Ollama.
+
+🔐 Seguridad: token del bot
+El nodo HTTP Request que llama a `getUpdates` contiene el marcador `<TELEGRAM_BOT_TOKEN>` en la URL. Antes de ejecutar el flujo, reemplázalo por el token de tu bot (o, mejor, usa la credencial de Telegram de n8n en lugar de escribirlo en la URL). Nunca subas un token real a un repositorio.
